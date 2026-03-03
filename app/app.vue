@@ -1,6 +1,7 @@
 <template>
   <div>
     <Analytics />
+    <SpeedInsights />
     <main class="app-shell">
       <header class="hero">
         <div class="hero-title">
@@ -67,6 +68,7 @@
 
 <script setup>
 import { Analytics } from '@vercel/analytics/nuxt'
+import { SpeedInsights } from '@vercel/speed-insights/vue'
 
 useHead({
   title: 'Excel to JSON Converter',
