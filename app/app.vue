@@ -1,5 +1,6 @@
 <template>
   <div>
+    <Analytics />
     <main class="app-shell">
       <header class="hero">
         <div class="hero-title">
@@ -65,6 +66,8 @@
 </template>
 
 <script setup>
+import { Analytics } from '@vercel/analytics/nuxt'
+
 useHead({
   title: 'Excel to JSON Converter',
   meta: [
